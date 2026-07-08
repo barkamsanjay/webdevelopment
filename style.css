@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: gray;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container{
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.screen{
+    background-color: white;
+    padding: 50px 100px;
+    border-radius: 10px;
+    color: orange;
+    text-align: center;
+}
+
+.start-btn{
+    background-color: orange;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    outline: none;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    animation: 0.2s ease-in-out;
+}
+
+.start-btn:hover{
+    background-color: rgba(255, 166, 0, 0.704);
+}
+
+
